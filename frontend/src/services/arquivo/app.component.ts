@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { ArquivoService, SolicitacaoArquivo } from './services/arquivo/arquivo.service';
+import { ArquivoService, SolicitacaoArquivo } from './arquivo.service';
 
 @Component({
   selector: 'app-root',
